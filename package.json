@@ -1,0 +1,15 @@
+{
+  "name": "mod-sync",
+  "version": "1.0.0",
+  "description": "Synchronise Minecraft mods from a GitHub repository to your computer",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "electron ."
+  },
+  "author": "Greenloop36",
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "electron": "^42.0.1"
+  }
+}

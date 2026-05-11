@@ -1,0 +1,290 @@
+html,
+body {
+    padding: 0;
+    margin: 0;
+
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    background-color: var(--background-colour);
+    color: var(--colour-body);
+
+    font-family: var(--font-body);
+
+    padding: 1em;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+
+    max-height: 100vh;
+    height: 100vh;
+}
+
+main [hidden=""] {
+    display: none;
+}
+
+/* Styling */
+h1,
+h2,
+h3 {
+    color: var(--colour-heading-2);
+}
+
+a {
+    color: var(--colour-link);
+    transition: all 0.2s;
+}
+
+a:hover {
+    color: var(--colour-link-hover);
+}
+
+button {
+    background-color: var(--colour-button-background);
+    color: var(--colour-button);
+
+    border: none;
+    border-radius: .75em;
+    font-family: inherit;
+    font-size: .9em;
+    padding: 1em;
+    font-weight: bold;
+
+    box-sizing: border-box;
+
+    cursor: pointer;
+
+    transition: all 0.2s;
+}
+
+button:hover {
+    background-color: var(--colour-button-background-hover);
+}
+
+button.button-secondary {
+    border: 1px solid var(--colour-button-background);
+    background-color: var(--colour-button-secondary-background);
+    color: var(--colour-button-background);
+
+    font-weight: normal;
+}
+
+button.button-secondary:hover {
+    background-color: var(--colour-button-secondary-background-hover);
+
+}
+
+.button-full {
+    width: 100%;
+}
+
+header p {
+    margin: 0;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: .5em;
+
+    margin-top: 1em;
+}
+
+header .subtitle {
+    font-size: 0.75em;
+}
+
+header .title {
+    font-weight: bold;
+    color: var(--colour-heading);
+}
+
+main {
+    height: 100%;
+}
+
+footer * {
+    margin: 0;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+}
+
+footer .links {
+    display: flex;
+    gap: 0.5em;
+
+    font-size: 0.75em;
+}
+
+/* Inputs */
+.input-container {
+    margin-top: 0.5em;
+
+    display: flex;
+    gap: 1em;
+    align-items: center;
+}
+
+.text-field {
+    width: 100%;
+    padding: 0.75em;
+    border-radius: .75em;
+    box-sizing: border-box;
+
+    border: 2px solid var(--colour-input-border);
+    color: var(--colour-input);
+    background-color: var(--colour-input-background);
+
+    font-size: 1em;
+    font-family: inherit;
+
+    outline: none;
+}
+
+.text-field:focus {
+    border: 2px solid var(--colour-input-border-selected)
+}
+
+.text-field::placeholder {
+    color: var(--colour-input-placeholder);
+}
+
+.checkbox {
+    appearance: none;
+    margin: 0;
+    width: 25px;
+    height: 25px;
+
+    border: 2px solid var(--colour-input-border);
+    /* box-shadow: 0 0 0px 2px var(--colour-input-border); */
+    border-radius: 3px;
+}
+
+.checkbox:checked {
+    background-image: url("../icons/checkbox.svg");
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+    background-size: 20px;
+
+    background-color: var(--colour-input-border);
+}
+
+/* Steps */
+.status {
+    margin-top: .5em;
+    display: flex;
+    gap: 0.5em;
+    font-weight: bold;
+}
+
+.status.ok {
+    color: var(--colour-green);
+}
+
+.status.error {
+    color: var(--colour-red);
+}
+
+.step-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+}
+
+.step {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+
+    background-color: var(--colour-step-background);
+    padding: 1em;
+    border: 1px solid var(--colour-step-border);
+    border-radius: .75em;
+
+    box-shadow: 0 3px 10px 3px var(--colour-shadow);
+}
+
+.step h2 {
+    margin: 0;
+    font-size: 1.5em;
+}
+
+.step p {
+    margin: 0;
+}
+
+/* Progress */
+@keyframes blink {
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+.progress {
+    height: 15px;
+    width: 100%;
+
+    background-color: var(--colour-progress-background);
+    border: 1px solid var(--colour-progress-border);
+    border-radius: 6767em;
+}
+
+.progress .bar {
+    display: block;
+    background-color: var(--colour-progress-bar);
+    height: 100%;
+    border-radius: 6767em;
+
+    transition: all 0.2s ease-out;
+}
+
+.progress[indeterminate=""] .bar {
+    animation: blink 1s infinite;
+    width: 100% !important;
+}
+
+/* Mod list */
+.mod-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.mod-list .mod {
+    display: flex;
+    gap: 1em;
+    align-items: center;
+}
+
+.mod-list .mod .details {
+    display: flex;
+    flex-direction: column;
+}
+
+.mod-list .mod .details .modname {
+    font-weight: bold;
+}
+
+.mod-list .mod .details .filename {
+    font-size: 0.75em;
+}
+
+.mod-list .mod:hover p {
+    text-decoration: underline;
+}

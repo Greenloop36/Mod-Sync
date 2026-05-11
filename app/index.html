@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- Configuration -->
+    <link rel="stylesheet" href="assets/config/colours/default.css">
+    <link rel="stylesheet" href="assets/config/fonts/default.css">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/styles/base.css">
+</head>
+<body>
+    <header>
+        <p class="title">
+            mod synchroniser
+        </p>
+
+        <p class="subtitle">
+            neoforge edition
+        </p>
+    </header>
+
+    <main>
+        <div class="step-container">
+            <div class="step">
+                <h2>Source Repository</h2>
+                <p>Select a GitHub repository to sync from</p>
+
+                <div class="input-container">
+                    <input type="text" class="text-field" placeholder="repository link...">
+                </div>
+
+                <p class="status error"></p>
+            </div>
+            
+            <div class="step">
+                <h2>Mods Folder</h2>
+                <p>Select the folder to synchronise to</p>
+
+                <div class="input-container browse">
+                    <input type="text" class="text-field" placeholder="repository link...">
+                    <button>Browse...</button>
+                </div>
+
+                <p class="status error"></p>
+            </div>
+            
+            <div class="step">
+                <h2>Actions</h2>
+                <p>Select a GitHub repository to sync from</p>
+
+                <div class="input-container browse">
+                    <button class="button-full button-secondary">Verify Files</button>
+                    <button class="button-full">Sync Now</button>
+                </div>
+
+                <p class="status error"></p>
+            </div>
+
+            <a href="/">Edit whitelist</a>
+        </div>
+
+        <div class="progress-screen">
+            <h2 class="title">Synchronising Mods...</h2>
+            <p class="label">Progress</p>
+
+            <div class="progress">
+                <span class="bar" style="width: 0%;"></span>
+            </div>
+
+            <div class="input-container browse">
+                <!-- <button class="button-full">Cancel</button> -->
+            </div>
+        </div>
+
+        <div class="verify-result">
+            <h2>Verify Local Mods: Resolve Conflicts</h2>
+            <p>
+                Some mods on the server were removed, or you have installed some mods not present on the server.
+            </p>
+
+            <p>
+                The following mods are not present on the server, but are installed on your game. <br>
+                Please select mods that you have installed yourself. Unselected mods will be deleted.
+            </p>
+
+            <p>
+                Mods that you select will be added to a whitelist, and will not appear here again. <br>
+                You can manage this whitelist from the home screen.
+            </p>
+            
+            <div class="step">
+                <div class="mod-list">
+                    <div class="mod">
+                        <input type="checkbox" name="" id="" class="checkbox">
+
+                        <div class="details">
+                            <p class="modname">mod name</p>
+                            <p class="filename">file name</p>
+                        </div>
+                    </div>
+
+                    <div class="mod">
+                        <input type="checkbox" id="selected" class="checkbox">
+
+                        <div class="details">
+                            <p class="modname">mod name</p>
+                            <p class="filename">file name</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-container browse">
+                <button class="button-full button-secondary">Cancel</button>
+                <button class="button-full">Submit</button>
+            </div>
+        </div>
+
+
+    </main>
+
+    <footer>
+        <p>
+            made by greenloop36
+        </p>
+
+        <div class="links">
+            <p>version 0.0</p>•
+            <a href="/">repository</a>•
+            <a href="/">releases</a>
+        </div>
+        
+    </footer>
+</body>
+</html>

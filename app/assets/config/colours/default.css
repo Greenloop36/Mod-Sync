@@ -1,0 +1,38 @@
+:root {
+    --background-colour: #352b47;
+
+    --colour-primary: #ffffff;
+    --colour-secondary: #ffffff;
+
+    --colour-body: #cec3da;
+    --colour-heading: var(--colour-primary);
+    --colour-heading-2: #e2dbeb;
+
+    --colour-link: #c9a7ff;
+    --colour-link-hover: #c77fb6;
+
+    --colour-input: var(--colour-body);
+    --colour-input-background: #2d2338;
+    --colour-input-border: #7f6d92;
+    --colour-input-border-selected: #c9a7ff;
+    --colour-input-placeholder: #9f8fb1;
+
+    --colour-button: #352b47;
+    --colour-button-background: #cec3da;
+    --colour-button-background-hover: #a99db6;
+    --colour-button-secondary-background: var(--background-colour);
+    --colour-button-secondary-background-hover: #211a2e;
+
+    --colour-step-background: #2a2238;
+    --colour-step-border: #7f6d92;
+
+    --colour-progress-background: #2d2338;
+    --colour-progress-border: #7f6d92;
+    --colour-progress-bar: #c77fb6;
+
+    --colour-shadow: rgba(0, 0, 0, 0.5);
+
+    --colour-green: #77c484;
+    --colour-red: #fc5f5f;
+
+}
