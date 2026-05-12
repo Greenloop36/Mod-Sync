@@ -7,6 +7,8 @@ const createWindow = () => {
     })
 
     win.loadFile('index.html')
+
+    return win
 }
 
 app.whenReady().then(() => {
@@ -17,7 +19,7 @@ app.whenReady().then(() => {
         return
     }
 
-    createWindow()
+    let window = createWindow()
 
     app.on('window-all-closed', () => {
         if (process.platform !== 'darwin') app.quit()

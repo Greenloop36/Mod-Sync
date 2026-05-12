@@ -20,8 +20,8 @@ body {
     flex-direction: column;
     gap: 1em;
 
-    max-height: 100vh;
-    height: 100vh;
+    /* max-height: 100vh;
+    height: 100%; */
 }
 
 main [hidden=""] {
@@ -264,6 +264,9 @@ footer .links {
     display: flex;
     flex-direction: column;
     gap: 1em;
+
+    max-height: 300px;
+    overflow: auto;
 }
 
 .mod-list .mod {
